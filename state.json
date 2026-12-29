@@ -417,9 +417,9 @@
     "3310.HK": {
       "tier": 4,
       "max_rvol": 15.76,
-      "last_pattern": "🔥 縮量轉放量啟動",
-      "last_ts": "2026-12-29T02:31:11Z",
-      "alert_count": 1
+      "last_pattern": "📊 高量換手異動",
+      "last_ts": "2026-12-29T07:16:08Z",
+      "alert_count": 2
     },
     "0470.HK": {
       "tier": 1,
