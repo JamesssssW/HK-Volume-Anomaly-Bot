@@ -462,6 +462,13 @@
       "last_pattern": "🔥 縮量轉放量啟動",
       "last_ts": "2026-12-29T03:31:07Z",
       "alert_count": 1
+    },
+    "0517.HK": {
+      "tier": 1,
+      "max_rvol": 2.57,
+      "last_pattern": "📊 單邊放量急升",
+      "last_ts": "2026-12-29T05:16:13Z",
+      "alert_count": 1
     }
   },
   "close_sent": false
