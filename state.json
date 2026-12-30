@@ -347,9 +347,9 @@
     "6936.HK": {
       "tier": 4,
       "max_rvol": 10.0,
-      "last_pattern": "📊 高量換手異動",
-      "last_ts": "2026-12-30T02:01:07Z",
-      "alert_count": 2
+      "last_pattern": "🚀 放量突破",
+      "last_ts": "2026-12-30T06:16:14Z",
+      "alert_count": 3
     },
     "0151.HK": {
       "tier": 3,
@@ -667,11 +667,11 @@
       "alert_count": 1
     },
     "0570.HK": {
-      "tier": 1,
-      "max_rvol": 3.17,
-      "last_pattern": "🚀 放量突破",
-      "last_ts": "2026-12-30T02:31:11Z",
-      "alert_count": 1
+      "tier": 2,
+      "max_rvol": 4.04,
+      "last_pattern": "📊 單邊放量急升",
+      "last_ts": "2026-12-30T06:16:14Z",
+      "alert_count": 2
     },
     "0390.HK": {
       "tier": 1,
