@@ -67,9 +67,9 @@
     "0552.HK": {
       "tier": 4,
       "max_rvol": 14.97,
-      "last_pattern": "⚡ 天量見頂／長上影",
-      "last_ts": "2026-12-30T01:46:11Z",
-      "alert_count": 1
+      "last_pattern": "🚀 放量突破",
+      "last_ts": "2026-12-30T03:01:07Z",
+      "alert_count": 2
     },
     "1286.HK": {
       "tier": 4,
@@ -389,9 +389,9 @@
     "2669.HK": {
       "tier": 3,
       "max_rvol": 6.45,
-      "last_pattern": "⚡ 天量見頂／長上影",
-      "last_ts": "2026-12-30T01:46:11Z",
-      "alert_count": 1
+      "last_pattern": "🚀 放量突破",
+      "last_ts": "2026-12-30T03:01:07Z",
+      "alert_count": 2
     },
     "1776.HK": {
       "tier": 3,
@@ -577,10 +577,10 @@
     },
     "2632.HK": {
       "tier": 3,
-      "max_rvol": 7.91,
-      "last_pattern": "🔥 縮量轉放量啟動",
-      "last_ts": "2026-12-30T02:01:07Z",
-      "alert_count": 1
+      "max_rvol": 8.16,
+      "last_pattern": "📊 單邊放量下挫",
+      "last_ts": "2026-12-30T03:01:07Z",
+      "alert_count": 2
     },
     "3317.HK": {
       "tier": 3,
@@ -597,11 +597,11 @@
       "alert_count": 2
     },
     "2723.HK": {
-      "tier": 1,
-      "max_rvol": 3.05,
+      "tier": 2,
+      "max_rvol": 4.23,
       "last_pattern": "💥 爆量陰跌／派發",
-      "last_ts": "2026-12-30T02:01:07Z",
-      "alert_count": 1
+      "last_ts": "2026-12-30T03:01:07Z",
+      "alert_count": 2
     },
     "1800.HK": {
       "tier": 1,
@@ -685,6 +685,48 @@
       "max_rvol": 2.57,
       "last_pattern": "📊 單邊放量急升",
       "last_ts": "2026-12-30T02:31:11Z",
+      "alert_count": 1
+    },
+    "1956.HK": {
+      "tier": 1,
+      "max_rvol": 3.53,
+      "last_pattern": "📊 單邊放量急升",
+      "last_ts": "2026-12-30T03:01:07Z",
+      "alert_count": 1
+    },
+    "1138.HK": {
+      "tier": 1,
+      "max_rvol": 2.69,
+      "last_pattern": "🚀 放量突破",
+      "last_ts": "2026-12-30T03:01:07Z",
+      "alert_count": 1
+    },
+    "2465.HK": {
+      "tier": 1,
+      "max_rvol": 3.12,
+      "last_pattern": "📊 單邊放量急升",
+      "last_ts": "2026-12-30T03:01:07Z",
+      "alert_count": 1
+    },
+    "2249.HK": {
+      "tier": 1,
+      "max_rvol": 2.57,
+      "last_pattern": "💥 爆量陰跌／派發",
+      "last_ts": "2026-12-30T03:01:07Z",
+      "alert_count": 1
+    },
+    "3311.HK": {
+      "tier": 1,
+      "max_rvol": 2.55,
+      "last_pattern": "🚀 放量突破",
+      "last_ts": "2026-12-30T03:01:07Z",
+      "alert_count": 1
+    },
+    "0728.HK": {
+      "tier": 1,
+      "max_rvol": 2.63,
+      "last_pattern": "🚀 放量突破",
+      "last_ts": "2026-12-30T03:01:07Z",
       "alert_count": 1
     }
   },
