@@ -569,11 +569,11 @@
       "alert_count": 1
     },
     "6600.HK": {
-      "tier": 3,
-      "max_rvol": 8.3,
+      "tier": 4,
+      "max_rvol": 17.2,
       "last_pattern": "💥 爆量陰跌／派發",
-      "last_ts": "2026-12-30T02:01:07Z",
-      "alert_count": 1
+      "last_ts": "2026-12-30T02:31:11Z",
+      "alert_count": 2
     },
     "2632.HK": {
       "tier": 3,
@@ -590,11 +590,11 @@
       "alert_count": 1
     },
     "3969.HK": {
-      "tier": 2,
-      "max_rvol": 4.87,
-      "last_pattern": "⚡ 天量見頂／長上影",
-      "last_ts": "2026-12-30T02:01:07Z",
-      "alert_count": 1
+      "tier": 3,
+      "max_rvol": 6.79,
+      "last_pattern": "🚀 放量突破",
+      "last_ts": "2026-12-30T02:31:11Z",
+      "alert_count": 2
     },
     "2723.HK": {
       "tier": 1,
@@ -636,6 +636,55 @@
       "max_rvol": 2.53,
       "last_pattern": "🔥 縮量轉放量啟動",
       "last_ts": "2026-12-30T02:01:07Z",
+      "alert_count": 1
+    },
+    "2335.HK": {
+      "tier": 1,
+      "max_rvol": 2.77,
+      "last_pattern": "💥 爆量陰跌／派發",
+      "last_ts": "2026-12-30T02:31:11Z",
+      "alert_count": 1
+    },
+    "1618.HK": {
+      "tier": 2,
+      "max_rvol": 4.75,
+      "last_pattern": "🔥 縮量轉放量啟動",
+      "last_ts": "2026-12-30T02:31:11Z",
+      "alert_count": 1
+    },
+    "6067.HK": {
+      "tier": 2,
+      "max_rvol": 4.01,
+      "last_pattern": "🔥 縮量轉放量啟動",
+      "last_ts": "2026-12-30T02:31:11Z",
+      "alert_count": 1
+    },
+    "9900.HK": {
+      "tier": 1,
+      "max_rvol": 3.32,
+      "last_pattern": "📊 單邊放量下挫",
+      "last_ts": "2026-12-30T02:31:11Z",
+      "alert_count": 1
+    },
+    "0570.HK": {
+      "tier": 1,
+      "max_rvol": 3.17,
+      "last_pattern": "🚀 放量突破",
+      "last_ts": "2026-12-30T02:31:11Z",
+      "alert_count": 1
+    },
+    "0390.HK": {
+      "tier": 1,
+      "max_rvol": 2.94,
+      "last_pattern": "🔥 縮量轉放量啟動",
+      "last_ts": "2026-12-30T02:31:11Z",
+      "alert_count": 1
+    },
+    "2228.HK": {
+      "tier": 1,
+      "max_rvol": 2.57,
+      "last_pattern": "📊 單邊放量急升",
+      "last_ts": "2026-12-30T02:31:11Z",
       "alert_count": 1
     }
   },
