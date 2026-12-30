@@ -556,10 +556,10 @@
     },
     "2068.HK": {
       "tier": 4,
-      "max_rvol": 79.62,
-      "last_pattern": "⚡ 天量見頂／長上影",
-      "last_ts": "2026-12-30T05:16:09Z",
-      "alert_count": 3
+      "max_rvol": 104.51,
+      "last_pattern": "🔥 縮量轉放量啟動",
+      "last_ts": "2026-12-30T06:46:21Z",
+      "alert_count": 4
     },
     "6651.HK": {
       "tier": 4,
@@ -570,10 +570,10 @@
     },
     "6600.HK": {
       "tier": 4,
-      "max_rvol": 17.2,
+      "max_rvol": 19.33,
       "last_pattern": "💥 爆量陰跌／派發",
-      "last_ts": "2026-12-30T02:31:11Z",
-      "alert_count": 2
+      "last_ts": "2026-12-30T06:46:21Z",
+      "alert_count": 3
     },
     "2632.HK": {
       "tier": 3,
