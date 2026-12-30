@@ -563,10 +563,10 @@
     },
     "6651.HK": {
       "tier": 4,
-      "max_rvol": 12.19,
+      "max_rvol": 14.83,
       "last_pattern": "💥 爆量陰跌／派發",
-      "last_ts": "2026-12-30T02:01:07Z",
-      "alert_count": 1
+      "last_ts": "2026-12-30T05:46:07Z",
+      "alert_count": 2
     },
     "6600.HK": {
       "tier": 4,
@@ -748,6 +748,13 @@
       "max_rvol": 2.53,
       "last_pattern": "🚀 放量突破",
       "last_ts": "2026-12-30T03:31:16Z",
+      "alert_count": 1
+    },
+    "2595.HK": {
+      "tier": 1,
+      "max_rvol": 3.12,
+      "last_pattern": "💥 爆量陰跌／派發",
+      "last_ts": "2026-12-30T05:46:07Z",
       "alert_count": 1
     }
   },
