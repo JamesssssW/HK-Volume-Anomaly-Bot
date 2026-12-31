@@ -399,6 +399,20 @@
       "last_pattern": "🔥 縮量轉放量啟動",
       "last_ts": "2026-12-31T03:01:11Z",
       "alert_count": 1
+    },
+    "1258.HK": {
+      "tier": 1,
+      "max_rvol": 3.04,
+      "last_pattern": "🔥 縮量轉放量啟動",
+      "last_ts": "2026-12-31T03:31:09Z",
+      "alert_count": 1
+    },
+    "1208.HK": {
+      "tier": 1,
+      "max_rvol": 2.56,
+      "last_pattern": "🔥 縮量轉放量啟動",
+      "last_ts": "2026-12-31T03:31:09Z",
+      "alert_count": 1
     }
   },
   "close_sent": false
