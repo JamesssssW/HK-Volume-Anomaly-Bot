@@ -350,6 +350,48 @@
       "last_pattern": "🔥 縮量轉放量啟動",
       "last_ts": "2026-12-31T01:46:07Z",
       "alert_count": 1
+    },
+    "6727.HK": {
+      "tier": 3,
+      "max_rvol": 9.13,
+      "last_pattern": "📊 單邊放量急升",
+      "last_ts": "2026-12-31T02:01:03Z",
+      "alert_count": 1
+    },
+    "0805.HK": {
+      "tier": 3,
+      "max_rvol": 6.6,
+      "last_pattern": "🔥 縮量轉放量啟動",
+      "last_ts": "2026-12-31T02:01:03Z",
+      "alert_count": 1
+    },
+    "2068.HK": {
+      "tier": 2,
+      "max_rvol": 4.85,
+      "last_pattern": "📊 單邊放量急升",
+      "last_ts": "2026-12-31T02:01:03Z",
+      "alert_count": 1
+    },
+    "0807.HK": {
+      "tier": 2,
+      "max_rvol": 4.18,
+      "last_pattern": "📊 單邊放量急升",
+      "last_ts": "2026-12-31T02:01:03Z",
+      "alert_count": 1
+    },
+    "2723.HK": {
+      "tier": 1,
+      "max_rvol": 2.84,
+      "last_pattern": "📊 單邊放量急升",
+      "last_ts": "2026-12-31T02:01:03Z",
+      "alert_count": 1
+    },
+    "6651.HK": {
+      "tier": 1,
+      "max_rvol": 2.9,
+      "last_pattern": "💥 爆量陰跌／派發",
+      "last_ts": "2026-12-31T02:01:03Z",
+      "alert_count": 1
     }
   },
   "close_sent": false
